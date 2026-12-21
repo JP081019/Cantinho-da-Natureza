@@ -68,14 +68,20 @@ function startGoogleAnalytics(allowed: () => boolean) {
 }
 
 export function SiteAnalytics() {
-  const [choice, setChoice] = useState(readChoice);
+  const [choice, setChoice] = useState<Choice | null>(null);
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setChoice(readChoice());
+    setMounted(true);
+  }, []);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [analyticsAllowed, setAnalyticsAllowed] = useState(false);
   function openSettings() {
     setAnalyticsAllowed(choice === "accepted");
     setSettingsOpen(true);
   }
-  const production = import.meta.env.PROD && location.origin === venue.url;
+  const production =
+    mounted && import.meta.env.PROD && location.origin === venue.url;
   const enabled = production && choice === "accepted";
   useEffect(() => {
     if (enabled) return startGoogleAnalytics(() => readChoice() !== "rejected");
@@ -109,7 +115,7 @@ export function SiteAnalytics() {
           }
         />
       )}
-      {choice === null &&
+      {mounted && choice === null &&
         createPortal(
           <aside
             className="analytics-notice"

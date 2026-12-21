@@ -131,8 +131,8 @@ export function Footer() {
       </div>
       <div className="footer-legal">
         <small>
-          © {new Date().getFullYear()} {venue.name}. Todos os direitos
-          reservados.
+          © <span suppressHydrationWarning>{new Date().getFullYear()}</span>{" "}
+          {venue.name}. Todos os direitos reservados.
         </small>
         <SiteAnalytics />
         <a className="footer-credit" href={venue.agency}>

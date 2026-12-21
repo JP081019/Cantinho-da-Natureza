@@ -10,7 +10,7 @@ export const sections = {
     title: "Torne o seu Evento",
     accent: "Inesquecível",
     description:
-      "A natureza como cenário para histórias que merecem ser lembradas.",
+      "Espaço para casamentos ao ar livre, ensaios e celebrações em Santo Amaro da Imperatriz, SC.",
     action: "Planejar meu evento",
     message:
       "Olá! Conheci o Cantinho da Natureza pelo site e gostaria de planejar um evento.",
@@ -19,7 +19,7 @@ export const sections = {
     title: "Descubra cada encanto",
     accent: "deste lugar",
     description:
-      "Explore cada cantinho, descubra nossos ambientes e imagine como seria celebrar seu próximo momento especial aqui.",
+      "Conheça os jardins, o gazebo e o lounge à beira do lago. Explore os ambientes para imaginar sua cerimônia, ensaio fotográfico ou comemoração.",
     action: "Imaginar meu evento aqui",
     message:
       "Olá! Gostaria de conhecer melhor o Cantinho e conversar sobre um evento.",
@@ -69,6 +69,11 @@ export interface Question {
 }
 export const questions: Question[] = [
   {
+    question: "Onde fica o Cantinho da Natureza?",
+    answer:
+      "Na Rua Geral Braço São João, em Vila Santana, Santo Amaro da Imperatriz, Santa Catarina. O mapa está na seção Como Chegar.",
+  },
+  {
     question: "Como posso consultar a disponibilidade de uma data?",
     answer:
       "Envie a data desejada e o tipo de evento para a equipe consultar a agenda.",
@@ -86,6 +91,11 @@ export const questions: Question[] = [
   {
     question: "Posso realizar casamentos, aniversários e outras comemorações?",
     answer:
-      "Conte à equipe o que você deseja celebrar para conversar sobre as possibilidades para o seu evento.",
+      "O espaço recebe casamentos ao ar livre, ensaios fotográficos e celebrações. Conte à equipe o tipo de evento para confirmar quais ambientes atendem ao seu plano.",
+  },
+  {
+    question: "Como pedir um orçamento?",
+    answer:
+      "Fale com a equipe pelo WhatsApp e envie o tipo de evento, a data desejada e o número estimado de convidados.",
   },
 ];
